@@ -1,0 +1,9 @@
+ body{background-color: aqua;
+    background-origin: padding-box;
+    border: 3px;
+ }
+ h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-style: normal;
+ }
+ 
